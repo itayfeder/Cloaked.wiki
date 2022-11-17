@@ -41,6 +41,6 @@ Inside the `lang` folder, you can store the translations of the cape's variant n
 
 Inside the `textures/cape` folder, you store your cape textures. The name of your cape texture must match the name of the cape variant's json file in the datapack.
 
-Here's a template texture for a cape:
+Here's a template texture for a cape (it's small, but it's the exact size you need):
 
 ![template](https://user-images.githubusercontent.com/24474796/202510585-2ca4d6b9-8f3c-4105-ae49-1fcfb7903e56.png)
