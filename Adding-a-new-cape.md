@@ -10,3 +10,9 @@ Your datapack will look like this:
 > > > [Cape pack ID]
 > > > > cape_data
 > > > > > your_cape.json
+
+inside the `cape_data` folder, you can place as many capes as you want. The cape's json file follows the following format:
+`{
+    "translationName": "[the translation key of your cape]",
+    "treasure": true/false
+`
